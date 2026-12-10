@@ -142,3 +142,6 @@ The market for translation and speech synthesis is expanding rapidly:
 4. Scale the product for broader adoption.
 
 **Together, we can break barriers and make the world truly UniLingual!**
+
+
+_Last checked: 10 December 2026_
